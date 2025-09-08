@@ -1,0 +1,8 @@
+python-telegram-bot>=20.0
+feedparser
+beautifulsoup4
+httpx
+python-dotenv
+openai
+SQLAlchemy
+validators
